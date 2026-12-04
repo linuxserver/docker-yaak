@@ -341,6 +341,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **04.12.26:** - Changes for Selkies 2.3.0 and built in window manager.
 * **20.04.26:** - Rebase to resolute.
 * **04.04.26:** - Make Wayland default disable with PIXELFLUX_WAYLAND=false.
 * **11.03.26:** - Push aarch64 image. Update external trigger.
