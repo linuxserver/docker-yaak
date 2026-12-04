@@ -102,6 +102,7 @@ init_diagram: |
   "yaak:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "20.04.26:", desc: "Rebase to resolute."}
   - {date: "04.04.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
   - {date: "11.03.26:", desc: "Push aarch64 image. Update external trigger."}
